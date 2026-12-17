@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi To-Do List | Faris</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Daftar Tugasku</h1>
+            <p>Kelola aktivitas harian dengan rapi dan terstruktur</p>
+        </header>
+
+        <!-- Form Tambah Tugas (Create)-->
+         <form id="todo-form">
+            <input
+                type="text"
+                id="todo-input"
+                placeholder="Tulis tugas baru..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit">Tambah</button>
+         </form>
+
+         <!-- Filter & Ringkasan-->
+          <div class="toolbar">
+            <div class="filter-buttons">
+                <button type="button" class="filter-btn active" data-filter="semua">Semua</button>
+                <button type="button" class="filter-btn" data-filter="aktif">Belum Selesai</button>
+                <button type="button" class="filter-btn" data-filter="selesai">Selesai</button>
+            </div>
+            <span id="todo-count">0 tugas tersisa</span>
+          </div>
+
+          <!-- Daftar Tugas (Read, Update, Delete) -->
+           <ul id="todo-list"></ul>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
